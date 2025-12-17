@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-sts": "3.716.0",
-    "@prismatic-io/spectral": "10.3.5"
+    "@prismatic-io/spectral": "10.12.2"
   },
   "devDependencies": {
     "@prismatic-io/eslint-config-spectral": "2.0.1",
