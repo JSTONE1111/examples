@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@prismatic-io/spectral": "10.6.3",
-    "fast-xml-parser": "5.2.5"
+    "fast-xml-parser": "5.3.4"
   },
   "devDependencies": {
     "@prismatic-io/eslint-config-spectral": "2.1.0",
