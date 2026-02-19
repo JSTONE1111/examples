@@ -18,7 +18,7 @@
   "dependencies": {
     "@msgpack/msgpack": "^3.1.2",
     "@openai/agents": "^0.0.12",
-    "@prismatic-io/spectral": "10.5.13",
+    "@prismatic-io/spectral": "10.16.2",
     "@slack/bolt": "^4.4.0",
     "@slack/web-api": "^7.9.3",
     "bufferutil": "^4.0.9",

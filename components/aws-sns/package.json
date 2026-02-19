@@ -14,7 +14,7 @@
     "test": "jest --passWithNoTests"
   },
   "dependencies": {
-    "@aws-sdk/client-sns": "^3.723.0",
+    "@aws-sdk/client-sns": "^3.993.0",
     "@prismatic-io/spectral": "10.3.5",
     "sns-validator": "^0.3.5",
     "aws-utils": "file:../../packages/aws-utils"
@@ -33,7 +33,7 @@
     "ts-jest": "29.1.1",
     "ts-loader": "9.2.3",
     "typescript": "5.5.3",
-    "webpack": "5.76.3",
+    "webpack": "5.105.2",
     "webpack-cli": "5.0.1"
   },
   "eslintConfig": {
