@@ -16,8 +16,8 @@
     ]
   },
   "dependencies": {
-    "@prismatic-io/spectral": "10.6.3",
-    "fast-xml-parser": "5.2.5"
+    "@prismatic-io/spectral": "10.16.2",
+    "fast-xml-parser": "5.3.6"
   },
   "devDependencies": {
     "@prismatic-io/eslint-config-spectral": "2.1.0",
@@ -27,7 +27,7 @@
     "ts-jest": "29.1.2",
     "ts-loader": "9.5.1",
     "typescript": "5.5.3",
-    "webpack": "5.98.0",
+    "webpack": "5.105.2",
     "webpack-cli": "6.0.1"
   }
 }
