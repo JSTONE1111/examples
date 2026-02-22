@@ -17,8 +17,8 @@
     "generate-regions-json": "aws ec2 describe-regions | jq '.Regions | map(.RegionName) | sort' > src/data/aws-regions.json"
   },
   "dependencies": {
-    "@aws-sdk/client-sts": "3.716.0",
-    "@prismatic-io/spectral": "10.3.5"
+    "@aws-sdk/client-sts": "3.995.0",
+    "@prismatic-io/spectral": "10.16.2"
   },
   "devDependencies": {
     "@prismatic-io/eslint-config-spectral": "2.0.1",

@@ -9,7 +9,7 @@
     "test": "jest"
   },
   "dependencies": {
-    "@prismatic-io/spectral": "10.4.4"
+    "@prismatic-io/spectral": "10.16.2"
   },
   "devDependencies": {
     "@prismatic-io/eslint-config-spectral": "2.0.1",

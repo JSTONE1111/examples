@@ -18,9 +18,9 @@
     "check-format": "prettier --check \"./src/**/*.{js,jsx,ts,tsx,css,html,json,scss}\""
   },
   "dependencies": {
-    "@prismatic-io/spectral": "10.3.12",
+    "@prismatic-io/spectral": "10.16.2",
     "mime-types": "2.1.35",
-    "minimatch": "^10.0.1",
+    "minimatch": "^10.2.1",
     "ssh2-sftp-client": "11.0.0"
   },
   "devDependencies": {

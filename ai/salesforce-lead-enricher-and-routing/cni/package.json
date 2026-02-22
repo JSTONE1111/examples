@@ -15,7 +15,7 @@
     ]
   },
   "dependencies": {
-    "@prismatic-io/spectral": "10.6.3"
+    "@prismatic-io/spectral": "10.16.2"
   },
   "devDependencies": {
     "@component-manifests/openai": "*",
