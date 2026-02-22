@@ -15,11 +15,11 @@
     "test": "echo 'no tests'"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "3.723.0",
-    "@aws-sdk/client-sns": "3.723.0",
+    "@aws-sdk/client-s3": "3.995.0",
+    "@aws-sdk/client-sns": "3.995.0",
     "@aws-sdk/lib-storage": "3.723.0",
-    "@aws-sdk/s3-request-presigner": "3.723.0",
-    "@aws-sdk/signature-v4-crt": "3.723.0",
+    "@aws-sdk/s3-request-presigner": "3.995.0",
+    "@aws-sdk/signature-v4-crt": "3.995.0",
     "@prismatic-io/spectral": "10.3.5",
     "aws-utils": "file:../../packages/aws-utils",
     "uuid": "^9.0.1"
